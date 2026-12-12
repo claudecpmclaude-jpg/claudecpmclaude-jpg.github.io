@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kevin Luis Rodríguez Morejón · Software developer</title>
+    <meta
+      name="description"
+      content="Junior software developer in Brasília. Websites, WhatsApp automations, backend systems and data pipelines."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111827'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' text-anchor='middle' fill='%2334d399'%3EK%3C/text%3E%3C/svg%3E"
+    />
+    <script type="module" src="src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="top">
+      <div class="wrap top-inner">
+        <a class="brand" href="#main"><span class="prompt" aria-hidden="true">~/</span>kevin</a>
+        <nav aria-label="Main">
+          <ul>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">What I do</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" type="button" aria-pressed="false">
+          <span class="label">Dark</span> theme
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <p class="eyebrow" id="hero-role">Junior software developer</p>
+        <h1 id="hero-title">Kevin Luis Rodríguez Morejón</h1>
+        <p class="lead" id="hero-summary"></p>
+        <p class="meta">
+          <span id="hero-location"></span>
+          <span aria-hidden="true">·</span>
+          <span><span id="project-count"></span> projects with tests and CI</span>
+        </p>
+        <p class="actions">
+          <a class="button primary" href="#projects">See projects</a>
+          <a class="button" id="hero-github" href="https://github.com/">GitHub profile</a>
+        </p>
+      </section>
+
+      <section id="projects" class="wrap" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-lead">
+          Personal projects, each with its own README, automated tests and a CI pipeline.
+        </p>
+        <div class="filters" role="group" aria-label="Filter projects by area" id="filters"></div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <ul class="projects" id="project-list"></ul>
+      </section>
+
+      <section id="services" class="wrap" aria-labelledby="services-title">
+        <h2 id="services-title">What I do</h2>
+        <ul class="services" id="service-list"></ul>
+      </section>
+
+      <section id="contact" class="wrap" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="section-lead">
+          Open to remote junior roles and to projects with local businesses.
+        </p>
+        <ul class="contact" id="contact-list"></ul>
+      </section>
+    </main>
+
+    <footer class="wrap foot">
+      <p>Built with plain HTML, CSS and JavaScript. No framework, no tracking.</p>
+    </footer>
+  </body>
+</html>
