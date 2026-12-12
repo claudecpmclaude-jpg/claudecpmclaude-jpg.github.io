@@ -3,7 +3,7 @@
 Personal portfolio site of **Kevin Luis Rodríguez Morejón**, junior software developer in Brasília.
 It lists my projects with a filter by area, a short description of what I do and how to reach me.
 
-Live at <https://claudecpmclaude-jpg.github.io/> once GitHub Pages is enabled for this repository.
+Live at <https://claudecpmclaude-jpg.github.io/>.
 
 ## How it's built
 
